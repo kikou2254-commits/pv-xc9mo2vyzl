@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>LoLショート レビューページ</title>
+    <link rel="icon" type="image/png" href="favicon.png" />
+    <style>
+      html, body { background: #0b0d17; margin: 0; }
+    </style>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="header">
+        <div class="header-title">確認ページ</div>
+        <div class="header-sub" id="header-sub"></div>
+        <div class="header-note">
+          映像・音声は確認用mp4そのものです。コメントはこのブラウザ内にだけ保存されます（サーバーには送られません。別の端末・ブラウザでは見えません）。
+        </div>
+      </header>
+
+      <main class="main">
+        <div class="player-wrap">
+          <video id="player" src="video.mp4" playsinline preload="auto"></video>
+          <div class="video-loading" id="video-loading">動画を読み込んでいます…</div>
+        </div>
+
+        <div class="seek-wrap">
+          <input type="range" id="seek" min="0" max="0" value="0" aria-label="シークバー" />
+          <div class="seek-markers" id="seek-markers"></div>
+        </div>
+
+        <div class="controls">
+          <button class="btn play" id="btn-play">▶ 再生</button>
+          <div class="step-group">
+            <button class="btn" id="btn-m10">-10f</button>
+            <button class="btn" id="btn-m1">-1f</button>
+            <button class="btn" id="btn-p1">+1f</button>
+            <button class="btn" id="btn-p10">+10f</button>
+          </div>
+          <button class="btn" id="btn-top">⏮ 最初</button>
+          <button class="btn" id="btn-mute">🔊 音声</button>
+          <label class="rate">
+            速度
+            <select id="rate">
+              <option value="0.5">0.5x</option>
+              <option value="1" selected>1.0x</option>
+              <option value="1.5">1.5x</option>
+              <option value="2">2.0x</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="position">
+          現在位置: <strong id="pos-cur">0:00.0 / f0</strong>
+          <span class="position-total" id="pos-total"></span>
+        </div>
+
+        <section class="segments">
+          <h2>区間ジャンプ</h2>
+          <div class="segs" id="segs"></div>
+        </section>
+
+        <section class="comments">
+          <h2>タイムスタンプ付きコメント</h2>
+          <div class="comment-form">
+            <button class="btn accent" id="btn-mark">📍 今の位置でコメント</button>
+            <span class="pending" id="pending" hidden>
+              記録位置: <span id="pending-pos"></span>
+              <button class="btn tiny" id="btn-unmark">取消</button>
+            </span>
+            <textarea id="draft" rows="3" placeholder="気になった所を書いてください（例: ここの数字の出方が速い）"></textarea>
+            <button class="btn accent" id="btn-add" disabled>コメントを追加</button>
+          </div>
+
+          <p class="empty" id="comments-empty">まだコメントはありません。</p>
+          <ul class="comment-list" id="comment-list"></ul>
+          <div class="export-row" id="export-row" hidden>
+            <button class="btn" id="btn-copy">全件コピー</button>
+            <button class="btn" id="btn-download">テキストでダウンロード</button>
+            <button class="btn danger" id="btn-clear">全削除</button>
+          </div>
+        </section>
+      </main>
+    </div>
+    <script src="config.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

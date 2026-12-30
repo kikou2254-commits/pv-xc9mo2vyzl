@@ -1,8 +1,8 @@
 window.PV_CONFIG = {
-  videoSrc: "video.mp4?b=1",
+  videoSrc: "video.mp4?b=2",
   fps: 30,
   totalFrames: 3434,
-  label: "第2弾 ラストウィスパー派生の考え方 v1",
-  lsKey: "pv-lol2-comments-v1",
+  label: "第2弾 ラストウィスパー派生の考え方 v2",
+  lsKey: "pv-lol2-comments-v2",
   segments: [[0.0,"フック ドミニクリガード"],[9.2,"前提 AD/クリ/貫通/価格"],[23.6,"貫通5%の差 +2〜3%"],[34.8,"構成例 AA差7〜12"],[57.9,"タンク GS最大15%→約20%"],[79.1,"重傷 800分の回復消去"],[89.4,"グラトナスブーツ"],[102.6,"締め ドミニク派？モータル派？"]]
 };

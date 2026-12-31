@@ -1,16 +1,18 @@
 window.PV_CONFIG = {
-  videoSrc: "video.mp4?b=2",
+  videoSrc: "video.mp4?b=4",
   fps: 30,
-  totalFrames: 3630,
-  label: "第3弾 チームゲームはパッションが大事 v2",
-  lsKey: "pv-lol3-comments-v2",
+  totalFrames: 2674,
+  label: "第4弾 敵が柔らかくても貫通は要るのか Codex版 v1",
+  lsKey: "pv-lol4-comments-codex1",
   segments: [
-    { start: 0.0, label: "フック" },
-    { start: 12.3, label: "実例" },
-    { start: 39.6, label: "コール例" },
-    { start: 72.4, label: "守る側" },
-    { start: 83.2, label: "事実・推測" },
-    { start: 98.8, label: "言われた側" },
-    { start: 111.9, label: "締め" }
+    { start: 0.0, label: "つかみ" },
+    { start: 3.58, label: "条件" },
+    { start: 17.02, label: "結果" },
+    { start: 30.4, label: "理由" },
+    { start: 42.2, label: "ズームの条件" },
+    { start: 51.04, label: "サステイン" },
+    { start: 62.16, label: "防具" },
+    { start: 72.56, label: "結論" },
+    { start: 85.62, label: "締め" }
   ]
 };

@@ -1,9 +1,9 @@
 window.PV_CONFIG = {
-  videoSrc: "video.mp4?b=4",
+  videoSrc: "video.mp4?b=5",
   fps: 30,
   totalFrames: 2674,
-  label: "第4弾 敵が柔らかくても貫通は要るのか Codex版 v1",
-  lsKey: "pv-lol4-comments-codex1",
+  label: "第4弾 敵が柔らかくても貫通は要るのか Codex版 v2",
+  lsKey: "pv-lol4-comments-codex2",
   segments: [
     { start: 0.0, label: "つかみ" },
     { start: 3.58, label: "条件" },

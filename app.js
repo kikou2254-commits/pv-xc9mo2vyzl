@@ -11,7 +11,11 @@ const FPS = CFG.fps || 24;
 const TOTAL = CFG.totalFrames || 1;
 const LABEL = CFG.label || "";
 const LS_KEY = CFG.lsKey || "pv-ep1-comments";
-const SEGS = Array.isArray(CFG.segments) ? CFG.segments : [];
+const SEGS = (Array.isArray(CFG.segments) ? CFG.segments : []).map((s) => {
+  if (Array.isArray(s)) return s;
+  if (s && typeof s === "object") return [(s.start || 0) / FPS, s.label || ""];
+  return [0, ""];
+});
 
 const $ = (id) => document.getElementById(id);
 const video = $("player");

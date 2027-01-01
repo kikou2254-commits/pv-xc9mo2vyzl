@@ -1,5 +1,5 @@
 window.PV_CONFIG = {
-  videoSrc: 'video.mp4?b=7',
+  videoSrc: 'video.mp4?b=8',
   fps: 30,
   totalFrames: 3447,
   label: '第5弾 サポアイバーンはパッシブが死んでても強い Codex版 v1',

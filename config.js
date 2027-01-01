@@ -1,9 +1,9 @@
 window.PV_CONFIG = {
-  videoSrc: 'video.mp4?b=8',
+  videoSrc: 'video.mp4?b=9',
   fps: 30,
   totalFrames: 3447,
-  label: '第5弾 サポアイバーンはパッシブが死んでても強い Codex版 v1',
-  lsKey: 'pv-lol5-comments-codex1',
+  label: '第5弾 サポアイバーンはパッシブが死んでても強い Codex版 v2b',
+  lsKey: 'pv-lol5-comments-codex2b',
   segments: [
     { start: 0, end: 378, label: '1 フック' },
     { start: 378, end: 1092, label: '2 理由1 レベル1のW' },

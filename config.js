@@ -1,16 +1,15 @@
 window.PV_CONFIG = {
-  videoSrc: 'video.mp4?b=6',
+  videoSrc: 'video.mp4?b=7',
   fps: 30,
-  totalFrames: 3630,
-  label: '第3弾 言い切る奴がチームを勝たせる Codex版 v1',
-  lsKey: 'pv-lol3-comments-codex1',
+  totalFrames: 3447,
+  label: '第5弾 サポアイバーンはパッシブが死んでても強い Codex版 v1',
+  lsKey: 'pv-lol5-comments-codex1',
   segments: [
-    { start: 0, end: 369, label: '1 フック' },
-    { start: 369, end: 1188, label: '2 実例: 割れた集団戦' },
-    { start: 1188, end: 1758, label: '3 コール例' },
-    { start: 1758, end: 2171, label: '4 「絶対」を付ける' },
-    { start: 2171, end: 2497, label: '5 サポートの言い切り' },
-    { start: 2497, end: 2965, label: '6 事実と推測' },
-    { start: 2965, end: 3630, label: '7 言われた側と締め' }
+    { start: 0, end: 378, label: '1 フック' },
+    { start: 378, end: 1092, label: '2 理由1 レベル1のW' },
+    { start: 1092, end: 1953, label: '3 理由2 Qの擬似フック' },
+    { start: 1953, end: 2805, label: '4 理由3 集団戦' },
+    { start: 2805, end: 3189, label: '5 理由4 編成' },
+    { start: 3189, end: 3447, label: '6 締め' }
   ]
 };

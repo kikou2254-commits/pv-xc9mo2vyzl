@@ -1,9 +1,9 @@
 window.PV_CONFIG = {
-  videoSrc: 'video.mp4?b=12',
+  videoSrc: 'video.mp4?b=13',
   fps: 30,
   totalFrames: 2443,
-  label: '第7弾 きっと相性が良いタイタンボーンタリック Codex版 v1',
-  lsKey: 'pv-lol7-comments-codex1',
+  label: '第7弾 きっと相性が良いタイタンボーンタリック Codex版 v2',
+  lsKey: 'pv-lol7-comments-codex2',
   segments: [
     { start: 0, end: 470, label: '1 フック＋概要' },
     { start: 470, end: 781, label: '2 主戦場はTOP' },
